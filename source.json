@@ -7,15 +7,11 @@
       "bundleIdentifier": "org.aircards.next",
       "developerName": "Mak5er",
       "localizedDescription": "Custom Apple Wallet cards",
-      "versions": [
-        {
-          "version": "1.3.2",
-          "date": "2026-10-04",
-          "size": 4638147,
-          "downloadURL": "https://github.com/Mak5er/AirCard-iOS/releases/download/v1.3.2/AirCard-iOS.ipa",
-          "minOSVersion": "27.0"
-        }
-      ]
+      "iconURL": "raw.githubusercontent.com",
+      "version": "1.3.2",
+      "versionDate": "2026-10-04",
+      "downloadURL": "github.com",
+      "size": 4638147
     }
   ]
 }
