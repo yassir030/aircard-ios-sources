@@ -1,10 +1,10 @@
 {
   "name": "AirCard-iOS",
-  "identifier": "org.aircards.next",
+  "identifier": "com.yassir030.aircard-sources",
   "apps": [
     {
       "name": "AirCard-iOS",
-      "bundleIdentifier": "com.mak5er.aircard",
+      "bundleIdentifier": "org.aircards.next",
       "developerName": "Mak5er",
       "localizedDescription": "Custom Apple Wallet cards",
       "versions": [
